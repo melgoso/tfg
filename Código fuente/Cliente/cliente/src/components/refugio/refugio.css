@@ -1,0 +1,70 @@
+#img-refugio {
+    width: 16rem;
+    max-height: 20rem;
+    overflow: hidden;
+    border: 1px solid black;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.info_refugio {
+    text-align: left;
+}
+
+.nombre_refugio {
+    font-weight: bold;
+}
+
+.datos_adopciones {
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: left;
+    justify-items: baseline;
+}
+
+.col.foto-refugio {
+    padding: 1rem;
+}
+
+.col.info {
+    border-radius: 10px;
+    padding: 0.2rem;
+    padding-left: 1.5rem;
+    background-color: rgb(216, 216, 255);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.col.info_refugio.contacto {
+    text-align: right;
+}
+
+.cargando {
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    justify-content: center;
+}
+
+.lista-contactos {
+    list-style: none;
+    padding-left: 0.75rem;
+}
+
+.lista-contactos>li>i {
+    margin-right: 0.6rem;
+    margin-bottom: 0.6rem;
+    font-size: larger;
+}
+
+/* Estilos para ventanas pequeñas (ancho menor a 768px) */
+@media (max-width: 768px) {
+    #col-imagen-refugio {
+        margin-bottom: 3rem;
+    }
+}
+
+/*@media (max-width: 995px) {
+    .info_refugio{
+        
+    }
+}*/

@@ -1,0 +1,106 @@
+.login-container {
+    margin-top: 50px;
+    width: 300px;
+    margin: auto;
+    padding: 30px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.row.roles {
+    margin-bottom: 0.8rem;
+}
+
+.btn.roles {
+    font-weight: bold;
+    color: #555;
+
+}
+
+.selected-role {
+    display: flex;
+    border-bottom: 1px solid rgb(103, 103, 103);
+    font-weight: bold;
+    justify-content: center;
+}
+
+.selected-role > .btn.roles {
+    font-size: 21px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.login-label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.login-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #146C94;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: #146C94;
+}
+
+.message-info {
+    color: #3a3a3a;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.title-inicio-sesion {
+    padding-top: 0.8rem;
+    /*border-top: 1px solid black;*/
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#loading-spinner {
+    width: 35px;
+    height: 35px;
+    border: 5px solid #ccc;
+    border-radius: 50%;
+    border-top-color: #000;
+    animation: spinner 1s linear infinite;
+    display: none;
+}
+
+.signUp {
+    margin-top: 20px;
+}
+
+.link-signup:hover {
+    color: rgb(224, 43, 43);
+}
+
+@keyframes spinner {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

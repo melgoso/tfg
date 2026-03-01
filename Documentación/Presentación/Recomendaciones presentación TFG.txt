@@ -1,0 +1,8 @@
+- Presentación de 20 minutos -> unas 20 diapositivas (1 diap/minuto aprox.).
+- Seguir la estructura de la memoria (introducción, estado del arte, objetivos y metodología, diseño y resolución, conclusiones y vías futuras).
+- El peso de las secciones también similar (mayor detalle en diseño y resolución).
+- Que sea lo más visual posible (++imágenes -> --texto); no recargar de texto las diapositivas.
+- Aprovechar todo el espacio de la diapositiva para que el texto empleado sea suficientemente grande (mínimo 20/24 ptos).
+- Si es posible, mostrar a través de vídeo o experiencia in situ la aplicación en funcionamiento.
+- Incluir el número de diapositiva. 
+- Intentad ir a la sala donde presentaréis con antelación y probad todo lo que vais a usar en el entorno, ppt, vídeos, etc.

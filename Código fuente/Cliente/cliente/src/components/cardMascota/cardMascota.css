@@ -1,0 +1,102 @@
+.card-mascota {
+    margin-bottom: 20px;
+}
+
+.card-body {
+    padding: 0%;
+    background-color: rgb(214, 214, 214);
+    height: 100%;
+    margin-bottom: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-text {
+    align-items: start;
+    font-weight: bold;
+    padding: 0.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 15px;
+}
+
+.card-title span {
+    color: black;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.span-sexo {
+    margin-left: 10px;
+}
+
+.card {
+    border: transparent;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card-title {
+    display: flex;
+    justify-content: center;
+    border-top-right-radius: 10px;
+    padding: 0.7rem;
+    text-align: left;
+    background-color: #AFD3E2;
+    color: black;
+    width: 100%;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 0px;
+}
+
+.ubicacion {
+    font-size: 11px;
+
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.estado-mascota {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.img_mascota {
+    overflow: hidden;
+}
+
+.img-fluid.masc {
+    width: auto;
+    height: auto;
+    object-fit: cover;
+    height: 100%;
+}
+
+.custom-link {
+    text-decoration: none;
+    color: #000;
+}
+
+.fa-venus {
+    color: #f263b0;
+}
+
+.fa-mars {
+    color: #6a7fff;
+}
+
+.nombre-mascota-card {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}

@@ -1,0 +1,50 @@
+/* Estilos para pantallas grandes */
+.menu-mis-mascotas {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    padding: 1.5rem;
+    border-radius: 5px;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+}
+
+.menu {
+    min-width: 250px;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    align-self: center;
+    min-height: max-content;
+}
+
+.content-title {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+/* Estilos para pantallas pequeñas */
+@media (max-width: 768px) {
+    .menu-mis-mascotas {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .menu {
+        min-width: 100px;
+    }
+
+    .content {
+        padding: 20px;
+        box-sizing: border-box;
+        text-align: center;
+        align-self: center;
+        min-height: max-content;
+        flex: 1;
+    }
+
+}

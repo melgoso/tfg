@@ -1,0 +1,260 @@
+/*Columnas: foto mascota e info*/
+.col {
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+#carrusel-fotos{
+  margin: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.card-anuncio {
+  margin-bottom: 1rem;
+}
+
+.card-body-info {
+  background-color: #d1eaff;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.pet-name {
+  text-align: left;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-right: 1rem;
+}
+
+.div-title {
+  display: flex;
+  align-items: baseline;
+  height: auto;
+  align-items: flex-end;
+}
+
+.div-title h2{
+  margin-bottom: inherit;
+}
+
+.pet-specie {
+  color: #6d6969;
+}
+
+.tipo_caso {
+  display: flex;
+  background-color: #146C94;
+  color: white;
+  border-radius: 5px;
+
+  margin-left: auto;
+  text-align: center;
+}
+
+.msj{
+  color:#333;
+  font-size: 20px;
+  margin: 10px;
+}
+
+.tipo_caso h4 {
+  margin: 0;
+  padding: 0.7rem;
+}
+
+/*titulos de la informacion*/
+h6 {
+  color: #6d6969;
+  font-weight: bold;
+}
+
+/*info*/
+h5 {
+  color: black;
+  font-weight: bold;
+}
+
+.hembra {
+  color: rgb(255, 127, 125);
+}
+
+.macho {
+  color: rgb(0, 123, 255);
+}
+
+.sin_identificar{
+  color: black;
+}
+
+.link-refugio{
+  text-decoration:underline rgb(36, 87, 108);
+}
+
+.link-refugio h5:hover{
+  color: rgb(255, 56, 96);
+}
+
+/*Casillas de la tabla*/
+.grid-item {
+  text-align: left;
+}
+
+/**/
+
+/*Salud*/
+
+/*Contendor de la lista*/
+.salud-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*Lista*/
+.list-group.salud {
+  background-color: #4F5255;
+  text-align: left;
+  margin-bottom: 1rem;
+  width: 80%;
+}
+
+/*Titulo*/
+.salud-titulo {
+  font-size: larger;
+  text-align: center;
+}
+
+.list-group-item.tit {
+  text-align: center;
+  font-weight: bold;
+}
+
+.list-group-item.salud {
+  background-color: rgb(180, 216, 215);
+}
+
+.check {
+  padding-right: 1rem;
+}
+
+/*Botones adopcion*/
+.botones_adopcion {
+  text-align: left;
+}
+
+.preg {
+  color: #146C94;
+  font-weight: bold;
+}
+
+.btn {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-right: 1rem;
+}
+
+.btn-toolbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn.adoptar {
+  background-color: #146C94;
+  font-weight: bold;
+  color: white;
+  font-size: 1.3rem;
+  width: 16rem;
+}
+
+.form-peticion {
+  text-align: left;
+  font-weight: lighter;
+}
+
+.form-control.tel{
+  width: 50%;
+}
+
+form label{
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.asterisco{
+  color: red;
+}
+
+.opcional{
+  font-size: 13px;
+}
+
+.cargando{
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.favorite-button {
+  background-color: #fff;
+  color: #333;
+  font-size: 16px;
+  padding: 10px 20px;
+  border: 1px solid #333;
+  border-radius: 22px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.favorite-button:hover {
+  background-color: #e31d1d;
+  color: #fff;
+  border-color: white;
+}
+
+.favorite-button.favorited {
+  background-color: #e31d1d;
+  color: #fff;
+  border-color: white;
+}
+
+.fa-heart {
+  margin-right: 5px; /* Espacio entre el icono y el texto */
+}
+
+.favorite-button:focus {
+  outline: none; /* Quita el contorno del botón al hacer clic */
+}
+
+.favorite-button:active {
+  transform: scale(0.95); /* Reduce el tamaño del botón al hacer clic */
+  border-color: #999;  /*Cambia el color del borde al hacer clic */
+}
+
+.footer-adopcion{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.modal-footer{
+  display: flex;
+  justify-content: center;
+}
+
+/* Estilos para ventanas pequeñas (ancho menor a 768px) */
+@media (max-width: 768px) {
+  #carrusel-fotos {
+    width: 20rem;
+  }
+
+  .botones_adopcion {
+    text-align: center;
+  }
+}

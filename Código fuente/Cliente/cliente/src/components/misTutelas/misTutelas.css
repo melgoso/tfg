@@ -1,0 +1,101 @@
+.tutelas-list-container {
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.opciones-filtro-tutelas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.opciones-filtro-tutelas button {
+    margin: 10px;
+    flex: 1 1 auto;
+    max-width: 120px;
+}
+
+.btn-outline-secondary {
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-bottom: 7px;
+    padding-top: 7px;
+}
+
+.tutelas-list {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+.tutela-card:hover {
+    background-color: #eaeaea;
+}
+
+.tutela-card {
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    background-color: #f6f6f6;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.tutela-card p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 5px;
+    text-align: left;
+    margin-left: 20px;
+}
+
+.img-fluid.tutela {
+    width: 200px;
+    height: auto;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+
+.tutela-nombre-mascota {
+    font-size: 1.5rem;
+    text-align: left;
+    margin-left: 20px;
+}
+
+.custom-link-tutelas {
+    color: black;
+    text-decoration: underline;
+}
+
+.custom-link-tutelas:hover {
+    color: rgb(255, 56, 96);
+}
+
+@media (max-width: 768px) {
+    .opciones {
+        width: 50%;
+    }
+
+    .tutela-card {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 10px;
+    }
+
+    .tutela-card > .tutela-info {
+        margin-bottom: 10px;
+    }
+
+    #foto-tutela{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+}

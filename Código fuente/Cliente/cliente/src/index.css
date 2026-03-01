@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans');
+
+body {
+  margin: 0;
+  background-color: #fdfbfb;
+  font-family: 'Kumbh Sans';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/**listRefugios**/
+#refugios {
+  margin-bottom: 50px;
+}
+
+/**listMascotas**/
+#mascotas {
+  margin-bottom: 50px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.no-mascotas {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.no-mascotas p {
+  font-size: 19px;
+  color: #474747;
+}
+
+/*Login*/
+.login-container {
+  margin-bottom: 50px;
+}
+
+#refugio {
+  margin-bottom: 50px;
+}
+
+.img-thumbnail.foto-perfil {
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+}

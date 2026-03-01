@@ -1,0 +1,22 @@
+.cargando {
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.cargando p {
+    margin-top: 16px;
+}
+
+.row.filtro-container {
+    margin-bottom: 2rem;
+    justify-content: center;
+}
+
+.container.listmascotas {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    padding: 1.5rem;
+    border-radius: 5px;
+}

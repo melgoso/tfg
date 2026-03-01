@@ -1,0 +1,47 @@
+#collapseOne form{
+    text-align: left;
+}
+
+.col.salud{
+    display: block;
+    align-self: flex-start;
+}
+
+.col.mod{
+    display: block;
+    align-self: flex-start;
+}
+
+.message-mod{
+    text-align: center;
+}
+
+.titulo-modificacion{
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+#collapseOne h5{
+    margin-top: 2rem;
+}
+
+#collapseOne form button{
+    margin-bottom: 2rem;
+}
+
+.accordion{
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.accordion-item.top{
+    border-bottom: 1px solid black;
+}
+
+.btn.eliminar {
+    background-color: #c54545;
+    font-weight: bold;
+    color: white;
+    font-size: 1.3rem;
+    width: 21rem;
+  }

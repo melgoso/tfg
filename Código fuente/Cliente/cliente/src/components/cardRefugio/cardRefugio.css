@@ -1,0 +1,39 @@
+.refugio {
+    background-color: #fff;
+    border-radius: 6px;
+    filter: drop-shadow(0 8px 8px rgba(225, 234, 238, .5));
+    max-height: 125px;
+    overflow: hidden;
+    display: flex;
+    border: 1px solid #dcdcdc;
+}
+
+.refugio:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.img-card-refugio {
+    block-size: auto;
+    max-inline-size: 100%;
+    width: 125px;
+    height: 125px;
+}
+
+.refugio .info{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content:center;
+}
+
+.refugio .info>.nombre {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.refugio .info>.location {
+    color: #949e9e !important;
+    margin-top: 0.4rem;
+}

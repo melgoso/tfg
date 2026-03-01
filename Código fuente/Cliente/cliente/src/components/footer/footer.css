@@ -1,0 +1,48 @@
+footer {
+    background-color: #146C94;
+    margin-top: 2rem;
+    padding: 50px 0;
+    border-top: 5px solid #333;
+    border-bottom: 5px solid #333;
+    min-height: 247px;
+    justify-content: baseline;
+}
+
+.footer h4 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.footer ul {
+    padding: 0;
+    list-style: none;
+}
+
+.footer ul li {
+    margin-bottom: 10px;
+}
+
+.footer ul li a {
+    color: #232323;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer ul li a:hover {
+    color: rgb(255, 101, 132);
+}
+
+.social-icons li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.social-icons li a {
+    color: #007bff;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.social-icons li a:hover {
+    color: #0056b3;
+}

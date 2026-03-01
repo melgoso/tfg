@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  backend-api:
+    image: petpals 
+    container_name: backend-api
+    ports:
+      - "8080:8080"
+    networks:
+      - petpals-network
+
+  frontend-app:
+    image: petpals-cliente
+    container_name: frontend-app
+    ports:
+      - "3000:3000"
+    networks:
+      - petpals-network
+
+networks:
+  petpals-network:
+    driver: bridge
